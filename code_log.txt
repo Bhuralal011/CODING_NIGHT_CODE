@@ -1,0 +1,242 @@
+2025-11-23-03:17:50 : Starting extraction for Category: Home Garden
+2025-11-23-03:18:20 : URL Opened: https://www.banggood.com/Wholesale-Home-and-Garden-ca-11001.html
+2025-11-23-03:18:20 : Scrolling to load products...
+2025-11-23-03:18:34 : Found 60 cards in Home Garden.
+2025-11-23-03:18:34 : Finished Home Garden. Extracted: 30 rows
+2025-11-23-03:18:36 : Starting extraction for Category: Jewelry
+2025-11-23-03:18:53 : URL Opened: https://www.banggood.com/Wholesale-Jewelry-and-Watch-ca-16001.html
+2025-11-23-03:18:53 : Scrolling to load products...
+2025-11-23-03:19:07 : Found 60 cards in Jewelry.
+2025-11-23-03:19:07 : Finished Jewelry. Extracted: 30 rows
+2025-11-23-03:19:10 : Starting extraction for Category: Computers
+2025-11-23-03:19:21 : URL Opened: https://www.banggood.com/Wholesale-Computer-and-Office-ca-15001.html
+2025-11-23-03:19:21 : Scrolling to load products...
+2025-11-23-03:19:36 : Found 60 cards in Computers.
+2025-11-23-03:19:36 : Finished Computers. Extracted: 30 rows
+2025-11-23-03:19:39 : Starting extraction for Category: Security
+2025-11-23-03:19:46 : URL Opened: https://www.banggood.com/Wholesale-Security-System-ca-18001.html
+2025-11-23-03:19:46 : Scrolling to load products...
+2025-11-23-03:20:00 : Found 0 cards in Security.
+2025-11-23-03:20:00 : Finished Security. Extracted: 0 rows
+2025-11-23-03:20:03 : Starting extraction for Category: Apparel
+2025-11-23-03:20:08 : URL Opened: https://www.banggood.com/Wholesale-Apparel-and-Accessories-ca-17001.html
+2025-11-23-03:20:08 : Scrolling to load products...
+2025-11-23-03:20:21 : Found 1 cards in Apparel.
+2025-11-23-03:20:21 : Finished Apparel. Extracted: 1 rows
+2025-11-23-03:25:57 : Starting extraction for Category: Home Garden
+2025-11-23-03:26:03 : URL Opened: https://www.banggood.com/Wholesale-Home-and-Garden-ca-11001.html
+2025-11-23-03:26:03 : Scrolling to load products...
+2025-11-23-03:26:18 : Found 60 cards in Home Garden.
+2025-11-23-03:26:18 : Finished Home Garden. Extracted: 30 rows
+2025-11-23-03:26:21 : Starting extraction for Category: Jewelry
+2025-11-23-03:26:31 : URL Opened: https://www.banggood.com/Wholesale-Jewelry-and-Watch-ca-16001.html
+2025-11-23-03:26:31 : Scrolling to load products...
+2025-11-23-03:26:45 : Found 60 cards in Jewelry.
+2025-11-23-03:26:45 : Finished Jewelry. Extracted: 30 rows
+2025-11-23-03:26:48 : Starting extraction for Category: Computers
+2025-11-23-03:26:58 : URL Opened: https://www.banggood.com/Wholesale-Computer-and-Office-ca-15001.html
+2025-11-23-03:26:58 : Scrolling to load products...
+2025-11-23-03:27:13 : Found 60 cards in Computers.
+2025-11-23-03:27:13 : Finished Computers. Extracted: 30 rows
+2025-11-23-03:27:16 : Starting extraction for Category: Electronics
+2025-11-23-03:27:59 : URL Opened: https://www.banggood.com/Wholesale-Electronics-ca-2001.html?bid=210705&from=nav
+2025-11-23-03:27:59 : Scrolling to load products...
+2025-11-23-03:28:12 : Found 60 cards in Electronics.
+2025-11-23-03:28:12 : Finished Electronics. Extracted: 60 rows
+2025-11-23-03:28:15 : Starting extraction for Category: Apparel
+2025-11-23-03:28:30 : URL Opened: https://www.banggood.com/Wholesale-Apparel-and-Accessories-ca-17001.html
+2025-11-23-03:28:30 : Scrolling to load products...
+2025-11-23-03:28:44 : Found 1 cards in Apparel.
+2025-11-23-03:28:44 : Finished Apparel. Extracted: 1 rows
+2025-11-23-03:30:07 : Starting extraction for Category: Home Garden
+2025-11-23-03:30:13 : URL Opened: https://www.banggood.com/Wholesale-Home-and-Garden-ca-11001.html
+2025-11-23-03:30:13 : Scrolling to load products...
+2025-11-23-03:30:28 : Found 60 cards in Home Garden.
+2025-11-23-03:30:28 : Finished Home Garden. Extracted: 30 rows
+2025-11-23-03:30:31 : Starting extraction for Category: Jewelry
+2025-11-23-03:30:37 : URL Opened: https://www.banggood.com/Wholesale-Jewelry-and-Watch-ca-16001.html
+2025-11-23-03:30:37 : Scrolling to load products...
+2025-11-23-03:30:50 : Found 60 cards in Jewelry.
+2025-11-23-03:30:50 : Finished Jewelry. Extracted: 30 rows
+2025-11-23-03:30:53 : Starting extraction for Category: Computers
+2025-11-23-03:30:59 : URL Opened: https://www.banggood.com/Wholesale-Computer-and-Office-ca-15001.html
+2025-11-23-03:30:59 : Scrolling to load products...
+2025-11-23-03:31:13 : Found 60 cards in Computers.
+2025-11-23-03:31:13 : Finished Computers. Extracted: 30 rows
+2025-11-23-03:31:16 : Starting extraction for Category: Electronics
+2025-11-23-03:31:21 : URL Opened: https://www.banggood.com/Wholesale-Electronics-ca-2001.html?bid=210705&from=nav
+2025-11-23-03:31:21 : Scrolling to load products...
+2025-11-23-03:31:35 : Found 60 cards in Electronics.
+2025-11-23-03:31:35 : Finished Electronics. Extracted: 60 rows
+2025-11-23-03:31:37 : Starting extraction for Category: RC-Drones
+2025-11-23-03:31:47 : URL Opened: https://www.banggood.com/Wholesale-RC-Drones-ca-7002.html?bid=21070101&from=nav
+2025-11-23-03:31:47 : Scrolling to load products...
+2025-11-23-03:32:01 : Found 2 cards in RC-Drones.
+2025-11-23-03:32:01 : Finished RC-Drones. Extracted: 2 rows
+2025-11-23-03:35:32 : Starting extraction for Category: Home Garden
+2025-11-23-03:35:37 : URL Opened: https://www.banggood.com/Wholesale-Home-and-Garden-ca-11001.html
+2025-11-23-03:35:37 : Scrolling to load products...
+2025-11-23-03:35:52 : Found 60 cards in Home Garden.
+2025-11-23-03:35:52 : Finished Home Garden. Extracted: 30 rows
+2025-11-23-03:35:55 : Starting extraction for Category: Jewelry
+2025-11-23-03:36:00 : URL Opened: https://www.banggood.com/Wholesale-Jewelry-and-Watch-ca-16001.html
+2025-11-23-03:36:00 : Scrolling to load products...
+2025-11-23-03:36:16 : Found 60 cards in Jewelry.
+2025-11-23-03:36:16 : Finished Jewelry. Extracted: 30 rows
+2025-11-23-03:36:19 : Starting extraction for Category: Computers
+2025-11-23-03:37:13 : URL Opened: https://www.banggood.com/Wholesale-Computer-and-Office-ca-15001.html
+2025-11-23-03:37:13 : Scrolling to load products...
+2025-11-23-03:37:27 : Found 60 cards in Computers.
+2025-11-23-03:37:27 : Finished Computers. Extracted: 30 rows
+2025-11-23-03:37:30 : Starting extraction for Category: Electronics
+2025-11-23-03:38:51 : Error in Electronics: Message: unknown error: net::ERR_NAME_NOT_RESOLVED
+  (Session info: chrome=142.0.7444.176)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff68b74a235
+	0x7ff68b4a2630
+	0x7ff68b2316dd
+	0x7ff68b22e228
+	0x7ff68b21eba9
+	0x7ff68b2209d7
+	0x7ff68b21f160
+	0x7ff68b21e917
+	0x7ff68b21e5db
+	0x7ff68b21c145
+	0x7ff68b21c9dc
+	0x7ff68b2359ea
+	0x7ff68b2dc8be
+	0x7ff68b2b2b0a
+	0x7ff68b2dbaba
+	0x7ff68b27b0ed
+	0x7ff68b27bf63
+	0x7ff68b775d60
+	0x7ff68b76fe8a
+	0x7ff68b791005
+	0x7ff68b4bd71e
+	0x7ff68b4c4e1f
+	0x7ff68b4ab7c4
+	0x7ff68b4ab97f
+	0x7ff68b4918e8
+	0x7ffb53c0259d
+	0x7ffb548caf38
+
+2025-11-23-03:38:53 : Starting extraction for Category: Flashlight
+2025-11-23-03:40:01 : Error in Flashlight: Message: unknown error: net::ERR_NAME_NOT_RESOLVED
+  (Session info: chrome=142.0.7444.176)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff68b74a235
+	0x7ff68b4a2630
+	0x7ff68b2316dd
+	0x7ff68b22e228
+	0x7ff68b21eba9
+	0x7ff68b2209d7
+	0x7ff68b21f160
+	0x7ff68b21e917
+	0x7ff68b21e5db
+	0x7ff68b21c145
+	0x7ff68b21c9dc
+	0x7ff68b2359ea
+	0x7ff68b2dc8be
+	0x7ff68b2b2b0a
+	0x7ff68b2dbaba
+	0x7ff68b27b0ed
+	0x7ff68b27bf63
+	0x7ff68b775d60
+	0x7ff68b76fe8a
+	0x7ff68b791005
+	0x7ff68b4bd71e
+	0x7ff68b4c4e1f
+	0x7ff68b4ab7c4
+	0x7ff68b4ab97f
+	0x7ff68b4918e8
+	0x7ffb53c0259d
+	0x7ffb548caf38
+
+2025-11-23-03:51:50 : Starting extraction for Category: Chargers
+2025-11-23-03:52:00 : URL Opened: https://www.banggood.com/Wholesale-Chargers-ca-1055.html
+2025-11-23-03:52:00 : Scrolling to load products...
+2025-11-23-03:52:14 : Found 60 cards in Chargers.
+2025-11-23-03:52:14 : Finished Chargers. Extracted: 30 rows
+2025-11-23-03:52:17 : Starting extraction for Category: Earphones
+2025-11-23-03:52:35 : URL Opened: https://www.banggood.com/Wholesale-Earbud-Headphones-and-Earphones-ca-1049.html
+2025-11-23-03:52:35 : Scrolling to load products...
+2025-11-23-03:52:49 : Found 60 cards in Earphones.
+2025-11-23-03:52:49 : Finished Earphones. Extracted: 30 rows
+2025-11-23-03:52:52 : Starting extraction for Category: Smart Watches
+2025-11-23-03:53:07 : URL Opened: https://www.banggood.com/Wholesale-Smart-Watch-ca-2210.html
+2025-11-23-03:53:07 : Scrolling to load products...
+2025-11-23-03:53:20 : Found 60 cards in Smart Watches.
+2025-11-23-03:53:20 : Finished Smart Watches. Extracted: 30 rows
+2025-11-23-03:53:23 : Starting extraction for Category: Cables
+2025-11-23-03:53:41 : URL Opened: https://www.banggood.com/Wholesale-Cables-ca-1014.html
+2025-11-23-03:53:41 : Scrolling to load products...
+2025-11-23-03:53:55 : Found 60 cards in Cables.
+2025-11-23-03:53:55 : Finished Cables. Extracted: 30 rows
+2025-11-23-03:53:57 : Starting extraction for Category: Power Supply Modules
+2025-11-23-03:54:25 : URL Opened: https://www.banggood.com/Wholesale-Power-Supply-Module-ca-2288.html
+2025-11-23-03:54:25 : Scrolling to load products...
+2025-11-23-03:54:40 : Found 60 cards in Power Supply Modules.
+2025-11-23-03:54:40 : Finished Power Supply Modules. Extracted: 30 rows
+2025-11-23-03:54:42 : Starting extraction for Category: Chargers
+2025-11-23-03:55:01 : URL Opened: https://www.banggood.com/Wholesale-Chargers-ca-1055.html
+2025-11-23-03:55:01 : Scrolling to load products...
+2025-11-23-03:55:15 : Found 60 cards in Chargers.
+2025-11-23-03:55:15 : Finished Chargers. Extracted: 30 rows
+2025-11-23-03:55:17 : Starting extraction for Category: Earphones
+2025-11-23-03:55:40 : URL Opened: https://www.banggood.com/Wholesale-Earbud-Headphones-and-Earphones-ca-1049.html
+2025-11-23-03:55:40 : Scrolling to load products...
+2025-11-23-03:55:54 : Found 60 cards in Earphones.
+2025-11-23-03:55:54 : Finished Earphones. Extracted: 30 rows
+2025-11-23-03:55:57 : Starting extraction for Category: Smart Watches
+2025-11-23-03:56:36 : URL Opened: https://www.banggood.com/Wholesale-Smart-Watch-ca-2210.html
+2025-11-23-03:56:36 : Scrolling to load products...
+2025-11-23-03:56:50 : Found 60 cards in Smart Watches.
+2025-11-23-03:56:50 : Finished Smart Watches. Extracted: 30 rows
+2025-11-23-03:56:53 : Starting extraction for Category: Cables
+2025-11-23-03:56:57 : URL Opened: https://www.banggood.com/Wholesale-Cables-ca-1014.html
+2025-11-23-03:56:57 : Scrolling to load products...
+2025-11-23-03:57:54 : Found 60 cards in Cables.
+2025-11-23-03:57:54 : Finished Cables. Extracted: 30 rows
+2025-11-23-03:57:56 : Starting extraction for Category: Power Supply Modules
+2025-11-23-03:58:25 : URL Opened: https://www.banggood.com/Wholesale-Power-Supply-Module-ca-2288.html
+2025-11-23-03:58:25 : Scrolling to load products...
+2025-11-23-03:58:39 : Found 60 cards in Power Supply Modules.
+2025-11-23-03:58:39 : Finished Power Supply Modules. Extracted: 30 rows
+2025-11-23-03:58:42 : Starting extraction for Category: Chargers
+2025-11-23-03:59:42 : URL Opened: https://www.banggood.com/Wholesale-Chargers-ca-1055.html
+2025-11-23-03:59:42 : Scrolling to load products...
+2025-11-23-03:59:55 : Found 30 cards in Chargers.
+2025-11-23-03:59:56 : Finished Chargers. Extracted: 0 rows
+2025-11-23-03:59:58 : Starting extraction for Category: Earphones
+2025-11-23-04:00:35 : URL Opened: https://www.banggood.com/Wholesale-Earbud-Headphones-and-Earphones-ca-1049.html
+2025-11-23-04:00:35 : Scrolling to load products...
+2025-11-23-04:00:49 : Found 60 cards in Earphones.
+2025-11-23-04:00:49 : Finished Earphones. Extracted: 30 rows
+2025-11-23-04:00:52 : Starting extraction for Category: Smart Watches
+2025-11-23-04:02:00 : Starting extraction for Category: Chargers
+2025-11-23-04:02:28 : URL Opened: https://www.banggood.com/Wholesale-Chargers-ca-1055.html
+2025-11-23-04:02:28 : Scrolling to load products...
+2025-11-23-04:02:42 : Found 60 cards in Chargers.
+2025-11-23-04:02:42 : Finished Chargers. Extracted: 30 rows
+2025-11-23-04:02:44 : Starting extraction for Category: Earphones
+2025-11-23-04:03:13 : URL Opened: https://www.banggood.com/Wholesale-Earbud-Headphones-and-Earphones-ca-1049.html
+2025-11-23-04:03:13 : Scrolling to load products...
+2025-11-23-04:03:27 : Found 60 cards in Earphones.
+2025-11-23-04:03:27 : Finished Earphones. Extracted: 30 rows
+2025-11-23-04:03:29 : Starting extraction for Category: Smart Watches
+2025-11-23-04:04:05 : URL Opened: https://www.banggood.com/Wholesale-Smart-Watch-ca-2210.html
+2025-11-23-04:04:05 : Scrolling to load products...
+2025-11-23-04:04:18 : Found 60 cards in Smart Watches.
+2025-11-23-04:04:18 : Finished Smart Watches. Extracted: 30 rows
+2025-11-23-04:04:21 : Starting extraction for Category: Cables
+2025-11-23-04:05:02 : URL Opened: https://www.banggood.com/Wholesale-Cables-ca-1014.html
+2025-11-23-04:05:02 : Scrolling to load products...
+2025-11-23-04:05:16 : Found 60 cards in Cables.
+2025-11-23-04:05:16 : Finished Cables. Extracted: 30 rows
+2025-11-23-04:05:19 : Starting extraction for Category: Power Supply Modules
+2025-11-23-04:06:08 : URL Opened: https://www.banggood.com/Wholesale-Power-Supply-Module-ca-2288.html
+2025-11-23-04:06:08 : Scrolling to load products...
+2025-11-23-04:06:22 : Found 30 cards in Power Supply Modules.
+2025-11-23-04:06:22 : Finished Power Supply Modules. Extracted: 30 rows
